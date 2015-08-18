@@ -4,21 +4,21 @@
 
 ##配置web.xml
 
->>><listener>
->>>        <listener-class>com.fkxpjj.mikoto.MikotoListener</listener-class>
->>></listener>
->>><context-param>
->>>    <param-name>appid</param-name>
->>>    <param-value>appid-value</param-value>
->>></context-param>
->>><context-param>
->>>    <param-name>appsecret</param-name>
->>>    <param-value>appsecret-value</param-value>
->>></context-param>
->>><context-param>
->>>    <param-name>token</param-name>
->>>    <param-value>token-value</param-value>
->>></context-param>
+><listener>
+>        <listener-class>com.fkxpjj.mikoto.MikotoListener</listener-class>
+></listener>
+><context-param>
+>    <param-name>appid</param-name>
+>    <param-value>appid-value</param-value>
+></context-param>
+><context-param>
+>    <param-name>appsecret</param-name>
+>    <param-value>appsecret-value</param-value>
+></context-param>
+><context-param>
+>    <param-name>token</param-name>
+>    <param-value>token-value</param-value>
+></context-param>
 
 配置一个listener和三个参数，appid和appsecret在开发者中心中直接查看，token随便填写
 
@@ -26,7 +26,7 @@
 
 创建新的servlet，在其doGet方法中加入代码：
 
->>>Mikoto.validate(req, resp);
+>Mikoto.validate(req, resp);
 
 之后将servlet在web.xml中配置好，其他MVC框架同理
 
