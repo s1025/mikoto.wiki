@@ -1,0 +1,15 @@
+`<listener>`
+        `<listener-class>com.fkxpjj.mikoto.MikotoListener</listener-class>`
+`</listener>`
+`<context-param>`
+    `<param-name>appid</param-name>`
+    `<param-value>wx591b08daf676e085</param-value>`
+`</context-param>`
+`<context-param>`
+    `<param-name>appsecret</param-name>`
+    `<param-value>921057ddd269c0ec8481430db96cc1bc</param-value>`
+`</context-param>`
+`<context-param>`
+    `<param-name>token</param-name>`
+    `<param-value>s</param-value>`
+`</context-param>`
