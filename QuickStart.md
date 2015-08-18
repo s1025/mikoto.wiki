@@ -4,21 +4,21 @@
 
 ##配置web.xml
 
-`<listener>`
-        `<listener-class>com.fkxpjj.mikoto.MikotoListener</listener-class>`
-`</listener>`
-`<context-param>`
-    `<param-name>appid</param-name>`
-    `<param-value>appid-value</param-value>`
-`</context-param>`
-`<context-param>`
-    `<param-name>appsecret</param-name>`
-    `<param-value>appsecret-value</param-value>`
-`</context-param>`
-`<context-param>`
-    `<param-name>token</param-name>`
-    `<param-value>token-value</param-value>`
-`</context-param>`
+`<listener>`<br/>
+        `<listener-class>com.fkxpjj.mikoto.MikotoListener</listener-class>`<br/>
+`</listener>`<br/>
+`<context-param>`<br/>
+    `<param-name>appid</param-name>`<br/>
+    `<param-value>appid-value</param-value>`<br/>
+`</context-param>`<br/>
+`<context-param>`<br/>
+    `<param-name>appsecret</param-name>`<br/>
+    `<param-value>appsecret-value</param-value>`<br/>
+`</context-param>`<br/>
+`<context-param>`<br/>
+    `<param-name>token</param-name>`<br/>
+    `<param-value>token-value</param-value>`<br/>
+`</context-param>`<br/>
 
 配置一个listener和三个参数，appid和appsecret在开发者中心中直接查看，token随便填写
 
