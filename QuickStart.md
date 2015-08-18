@@ -1,15 +1,34 @@
-```<listener>
+##引入mikoto
+
+下载好mikoto的jar包后，将其添加到web项目的lib目录下即可
+
+##配置web.xml
+
+<listener>
         <listener-class>com.fkxpjj.mikoto.MikotoListener</listener-class>
 </listener>
 <context-param>
     <param-name>appid</param-name>
-    <param-value>wx591b08daf676e085</param-value>
+    <param-value>appid-value</param-value>
 </context-param>
 <context-param>
     <param-name>appsecret</param-name>
-    <param-value>921057ddd269c0ec8481430db96cc1bc</param-value>
+    <param-value>appsecret-value</param-value>
 </context-param>
 <context-param>
     <param-name>token</param-name>
-    <param-value>s</param-value>
-</context-param>```
+    <param-value>token-value</param-value>
+</context-param>
+
+配置一个listener和三个参数，appid和appsecret在开发者中心中直接查看，token随便填写
+
+##配置Servlet
+
+创建新的servlet，在其doGet方法中加入代码：
+Mikoto.validate(req, resp);
+
+之后将servlet在web.xml中配置好，其他MVC框架同理
+
+##配置url
+
+在开发者中心中配置服务器，url填入上面servlet的url，token中填入web.xml中写的token参数，密钥现在随便填写一个，选择明文模式，点击提交，出现成功窗口表明微信平台接入成功。
