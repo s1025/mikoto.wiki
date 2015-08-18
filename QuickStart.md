@@ -4,13 +4,13 @@
 
 ##配置web.xml
 
-><listener>
->        <listener-class>com.fkxpjj.mikoto.MikotoListener</listener-class>
-></listener>
-><context-param>
+>'<listener>'
+>        '<listener-class>com.fkxpjj.mikoto.MikotoListener</listener-class>'
+>'</listener>'
+>'<context-param>
 >    <param-name>appid</param-name>
 >    <param-value>appid-value</param-value>
-></context-param>
+></context-param>'
 ><context-param>
 >    <param-name>appsecret</param-name>
 >    <param-value>appsecret-value</param-value>
