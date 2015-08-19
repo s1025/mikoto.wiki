@@ -1,6 +1,6 @@
 ##引入mikoto
 
-下载好mikoto的jar包后，将其添加到web项目的lib目录下即可
+下载好mikoto的jar包后，将其和相关依赖包添加到web项目的lib目录下即可
 
 ##配置web.xml
 
