@@ -9,3 +9,7 @@
 - [dom4j](http://www.dom4j.org/dom4j-1.6.1/)
 - [gson](https://github.com/google/gson)
 - [xstream](http://camel.apache.org/xstream.html)
+
+##参考资料
+
+- [微信文档](http://mp.weixin.qq.com/wiki/home/index.html)
