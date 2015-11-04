@@ -1,26 +1,32 @@
-##引入mikoto
+##环境搭建
 
-下载好mikoto的jar包后，将其和相关依赖包添加到web项目的lib目录下即可
+1.导入jar：
 
-##配置web.xml
+将mikoto的jar包及相关依赖包导入到项目中，依赖包在mikoto包中的lib目录下。
 
-`<listener>`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;`<listener-class>com.fkxpjj.mikoto.MikotoListener</listener-class>`<br/>
-`</listener>`<br/>
-`<context-param>`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;`<param-name>appid</param-name>`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;`<param-value>appid-value</param-value>`<br/>
-`</context-param>`<br/>
-`<context-param>`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;`<param-name>appsecret</param-name>`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;`<param-value>appsecret-value</param-value>`<br/>
-`</context-param>`<br/>
-`<context-param>`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;`<param-name>token</param-name>`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;`<param-value>token-value</param-value>`<br/>
-`</context-param>`<br/>
+2.参数配置：
 
-配置一个listener和三个参数，appid和appsecret在开发者中心中直接查看，token随便填写
+本框架的所需参数都会保存在 WEB-INF 下的 kuroko.properties 文件中
+
+`[WebChat]`
+
+`appid = `
+
+`appsecret = `
+
+`token = `
+
+`[DB]`
+
+`url = `
+
+`user = `
+
+`passwd =`
+
+3.添加监听器：
+
+com.s1025.kuroko.KurokoListener
 
 ##配置Servlet
 
